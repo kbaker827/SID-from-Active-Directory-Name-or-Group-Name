@@ -1,7 +1,4 @@
 # SID-from-Active-Directory-Name-or-Group-Name
-
-[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
-
 This script will get the SID from name or group name in Active Directory.This requires the Active Directory module for PowershellReplace the Domain Name and Group Name with the name you need the SID for.#Determine SID from user or group#Change name of user or group in $name variable.
 
 ## Connect with me at
